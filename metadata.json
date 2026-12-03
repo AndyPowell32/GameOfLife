@@ -1,0 +1,6 @@
+{
+  "name": "Conway's Game of Life",
+  "description": "An interactive simulation of Conway's Game of Life cellular automaton with classic patterns, drawing tools, and step-by-step playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
